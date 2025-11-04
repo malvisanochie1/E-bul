@@ -1,0 +1,374 @@
+"use client";
+import Hero from "@/public/assets/forex/hero.webp";
+import Strength from "@/public/assets/forex/strength-bg.webp";
+import Forex from "@/public/assets/forex/forexImg.webp";
+import Image from "next/image";
+import Line from "@/public/assets/shares/line.png";
+import Phone from "@/public/assets/crypto-futures/phone.webp";
+import { forex_data } from "@/constants";
+import Link from "next/link";
+import { config } from "@/constants";
+import Wrapper from "@/components/ui/Wrapper";
+import { Choice } from "@/components/ui/choice";
+import Container from "@/components/ui/container";
+import {
+  Accordion,
+  AccordionItem,
+  AccordionTrigger,
+  AccordionContent,
+} from "@/components/ui/Accordion";
+import { TabsDemo } from "@/components/ui/tabDemo";
+import Started from "@/public/assets/crypto-futures/Get_started.webp";
+
+const crypto = () => {
+  return (
+    <>
+      <div className="relative h-[60vh]  overflow-hidden">
+        <Image
+          width={1920}
+          height={1080}
+          src={Hero}
+          alt="hero image"
+          className="w-full absolute h-full object-cover top-0 left-0 "
+        />
+        <div className="absolute w-full h-full bg-black/75"></div>
+
+        <div className="relative z-10 flex-col flex items-center justify-center h-full bg-black/70-">
+          <div className="max-w-2xl">
+            <h1 className="text-gray-300 md:text-4xl sm:text-3xl text-2xl font-extrabold text-center">
+              Trade 40+ Cryptocurrency <br />
+              CFDs with low fees
+            </h1>
+            <p className="text-xs md:text-xl text-gray-400 text-center mt-10">
+              Want to trade CFDs on Bitcoin, Ether, Ripple, or even Dogecoin?
+              Our easy-to-use trading platform has you covered.
+            </p>
+            <div className="my-10 flex items-center gap-4 justify-center">
+              <Link
+                href={config.login_url}
+                className="bg-hBlue text-gray-200 font-bold py-3 sm:py-4 px-8 sm:px-14 rounded transition-transform duration-300 ease-in-out transform hover:scale-105"
+              >
+                Open CFD account{" "}
+              </Link>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <Wrapper>
+        <Container>
+          <section id="market" className="w-full">
+            <div className="w-full  flex justify-between">
+              <div className="w-full px-1 md:p-5 py-20 md:py-32 bg-white rounded-2xl ">
+                <div className="">
+                  <div className="text-[#0A0A0A] text-center max-w-3xl mx-auto">
+                    <h1 className="my-1 text-2xl md:text-4xl lg:text-5xl font-bold ">
+                      Diversify your portfolio with
+                      <span className="text-[#3760FF]">
+                        Crypto CFD trading{" "}
+                      </span>
+                    </h1>
+                    <p className="text-sm  text-gray-600 dark:text-gray-300 group-hover:font-semibold lg:text-base text-foreground/80 my-6">
+                      Discover a world of trading possibilities, with access to
+                      a wide range of Crypto CFDs, and enjoy some of the best
+                      leveraged trading conditions in the industry.
+                    </p>
+                  </div>
+                  <TabsDemo />
+                  <div className="text-[#0A0A0A] text-center max-w-3xl mx-auto pt-5 sm:pt-10">
+                    <h1 className="my-1 text-2xl md:text-4xl lg:text-5xl font-bold ">
+                      choiceTrade on the platform <br />
+                      of
+                      <span className="text-[#3760FF]"> your choice </span>
+                    </h1>
+                    <p className="text-sm sm:text-lg  text-gray-600 dark:text-gray-300 group-hover:font-semibold lg:text-base text-foreground/80 my-6">
+                      Experience seamless trading whether you&apos;re at home using
+                      our webtrader or on the move with our app. Enjoy the
+                      convenience of trading anytime and anywhere with us.
+                    </p>
+                  </div>
+                  <Choice />
+                </div>
+              </div>
+            </div>
+          </section>
+        </Container>
+      </Wrapper>
+
+      <Wrapper>
+        <Container>
+          <section>
+            <div className=" text-center max-w-3xl mt-5 mb-5 md:mb-10 sm:mt-20 mx-auto">
+              <h1 className="my-3 text-2xl md:text-4xl lg:text-5xl font-bold ">
+                Everything you need to
+                <span className="text-[#3760FF]"> succeed </span>
+              </h1>
+              <p className="sm:text-lg text-gray-500">
+                Want to buy Bitcoin outright or trade CFDs on Gold or EUR/USD?
+                We&rsquo;ve got you covered with access to 100+ global markets on one
+                platform.
+              </p>
+            </div>
+          </section>
+          <section className="bg-slate-900 w-full min-h-64 my-10 rounded-xl">
+            <div className="grid lg:grid-cols-12 grid-cols-1 gap-4">
+              <div className="col-span-7  p-5 md:py-20 md:ps-20 ">
+                {" "}
+                <h1 className="my-1 text-gray-200 text-2xl md:text-4xl font-bold ">
+                  Complete simple tasks for exclusive rewards
+                </h1>
+                <p className="text-sm  text-gray-600- dark:text-gray-200 group-hover:font-semibold lg:text-base text-foreground/80 my-7">
+                  Earn money to trade with by completing simple tasks.
+                </p>
+                <p className="underline text-lg text-gray-200 font-bold">
+                  Terms & Conditions
+                </p>
+                <div className="mt-7 flex  items-center gap-6 w-full">
+                  <a
+                    target="_blank"
+                    href={config.login_url}
+                    className="hover:bg-[#2955FF] w-full shadow-[#191d2e] shadow-xl relative border-[#2955FF] text-center py-3 rounded-xl bg-[#0070f3] font-bold text-white transition duration-200 lg:text-xl md:ease-linear md:w-60"
+                  >
+                    Open account
+                  </a>
+                </div>
+              </div>
+              <div className="col-span-5 flex justify-items-center items-end">
+                <div>
+                  <Image
+                    width={400}
+                    height={400}
+                    src={Phone}
+                    alt="Image of a phone with trading signals"
+                  />
+                </div>
+              </div>
+            </div>
+          </section>
+        </Container>
+      </Wrapper>
+
+      <Wrapper className="py-12">
+        <Container>
+          <section className="w-full" id="about">
+            <div className="w-full  flex justify-between md:p-8">
+              <div className="w-full px-1 md:p-5 py  bg-white rounded-2xl ">
+                <div className="">
+                  <div className="container mx-auto p-8">
+                    {/* Mission and Vision Section */}
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                      {/* Mission Box */}
+
+                      {/* Vision Box */}
+                    </div>
+
+                    {/* Values Section */}
+                    <div className="mt-12">
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        {forex_data.values.map((value, index) => (
+                          <div
+                            key={index}
+                            className="bg-gray-100 rounded-2xl p-12 text-center"
+                          >
+                            <h3 className="text-xl text-[#3760FF] font-semibold mb-2">
+                              {value.title}
+                            </h3>
+                            <p className="text-gray-600 dark:text-gray-300">
+                              {value.description}
+                            </p>
+
+                            <div className="py-6">
+                              <Image
+                                className="h-full  object-center object-cover"
+                                alt="hero image"
+                                src={value.image}
+                                width={500}
+                                height={700}
+                              />
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </Container>
+      </Wrapper>
+
+      <section>
+        <div className="col-span-7  p-5 md:py-20 md:ps-20 ">
+          {" "}
+          <h1 className="my-1 text-gray-200 text-2xl md:text-5xl font-bold ">
+            Why trade <br />
+            Forex CFDs with us?
+          </h1>
+          <p className="text-sm  text-gray-600- dark:text-gray-200 group-hover:font-semibold lg:text-lg text-foreground/80 my-7 max-w-3xl">
+            With a {config.site_name} CFD trading account, you have access to
+            over 100 global markets, and some of the best trading conditions
+            around.
+          </p>
+          <p className="underline text-lg text-gray-200 font-bold">
+            Terms & Conditions
+          </p>
+          <div className="mt-7 flex  items-center gap-6 w-full">
+            <a
+              target="_blank"
+              href={config.login_url}
+              className="hover:bg-[#2955FF] w-full shadow-[#191d2e] shadow-xl relative border-[#2955FF] text-center py-3 rounded-xl bg-[#0070f3] font-bold text-white transition duration-200 lg:text-xl md:ease-linear md:w-60"
+            >
+              Open account
+            </a>
+          </div>
+          <p className="text-xs mt-4">Trading involves risk</p>
+        </div>
+        <div>
+          <div className="max-w-7xl mx-auto p-2 sm:p-4 md:p-8 mb-5 sm:mb-10">
+            <div className="grid grid-cols-1 mt-4 gap-4 md:grid-cols-4 group-hover: lg:gap-8 divide-x-2 divide-slate-800">
+              {[
+                {
+                  title: "Spreads from 0.1",
+                  description: "Low trading costs & 0 fees.",
+                  icon: "/assets/forex/spreads.webp",
+                },
+                {
+                  title: "1M+ clients",
+                  description: "Traders worldwide trust us.",
+                  icon: "/assets/forex/clients.webp",
+                },
+                {
+                  title: "Rated 4.6",
+                  description: "High ratings globally",
+                  icon: "/assets/forex/rating.webp",
+                },
+                {
+                  title: "24/7 support",
+                  description: "Human help when you need it.",
+                  icon: "/assets/forex/support.webp",
+                },
+              ].map((offer) => (
+                <div
+                  key={offer.title}
+                  className="flex w-full overflow-hidden bg-slate-900- px-2 sm:px-4 md:px-8 group hover:bg-slate-800- justify-between relative hover:scale-105 transition-all duration-300 ease-in-ou"
+                >
+                  <div className="flex items-center justify-items-center w-full h-full">
+                    <div className="text-[#0A0A0A]  mx-auto  gap-y-4">
+                      <div className="my-4">
+                        <Image
+                          width={500}
+                          height={500}
+                          src={offer.icon} // Changed from offer.img to offer.icon
+                          className="mx-auto max-w-16"
+                          alt={offer.title} // Provide a meaningful alt text
+                        />
+                      </div>
+                      <h1 className="text-lg md:text-2xl text-center group-hover:text-gray-200 my-1 font-bold text-gray-500">
+                        {offer.title}
+                      </h1>
+                      <p className="text-gray-500 group-hover:text-gray-400 dark:text-gray-300 lg:text-base text-center text-foreground/80 sm:mt-4">
+                        {offer.description}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div className="max-w-4xl mx-auto">
+        <Accordion type="single" collapsible className="w-full">
+          <AccordionItem value="item-1" className="border-gray-500 border-0">
+            <AccordionTrigger className="text-gray-500 bg-slate-900 rounded-2xl px-4 my-4">
+              What is Crypto CFD trading?
+            </AccordionTrigger>
+            <AccordionContent className="text-gray-500 px-4">
+              CFD (contract for difference) trading provides the opportunity to
+              benefit from both raising and falling price movements of the
+              underlying asset without actually having to own the underlying
+              asset itself.
+            </AccordionContent>
+          </AccordionItem>
+          <AccordionItem value="item-2" className="border-gray-500 border-0">
+            <AccordionTrigger className="text-gray-500 bg-slate-900 rounded-2xl px-4 my-4">
+              How do CFDs on cryptocurrencies work?
+            </AccordionTrigger>
+            <AccordionContent className="text-gray-500 px-4">
+              Cryptocurrency CFD trading allows you to invest and capitalise on
+              the price movements of the underlying assets by leverage trading
+              the selected asset on margin in contrast to actually purchasing
+              the asset itself and bearing the high risk and dangers of its
+              volatility.
+            </AccordionContent>
+          </AccordionItem>
+          <AccordionItem value="item-3" className="border-gray-500 border-0">
+            <AccordionTrigger className="text-gray-500 bg-slate-900 rounded-2xl px-4 my-4">
+              What are the benefits of Crypto CFDs?
+            </AccordionTrigger>
+            <AccordionContent className="text-gray-500 px-4">
+              Primary benefit of trading Crypto CFDs is the 24/7 market
+              availability allowing you to open a trade (Buy or Sell) during the
+              day or night. Additionally cryptocurrency CFDs provide the ability
+              to significantly diversify your portfolio by investing in a large
+              pool of instruments.
+            </AccordionContent>
+          </AccordionItem>
+          <AccordionItem value="item-4" className="border-gray-500 border-0">
+            <AccordionTrigger className="text-gray-500 bg-slate-900 rounded-2xl px-4 my-4">
+              What Crypto CFDs does {config.site_name} offer?
+            </AccordionTrigger>
+            <AccordionContent className="text-gray-500 px-4">
+              {config.site_name} offers a wide range of Crypto CFDs instruments.
+              Starting from the most popular, such as Bitcoin, Ethereum,
+              Litecoin, EOS, DOT to the more exotic ones like Filecoin, MANA,
+              VET and many others.
+            </AccordionContent>
+          </AccordionItem>
+        </Accordion>
+      </div>
+
+      <Wrapper>
+        <Container>
+          <section className="bg-slate-900 w-full min-h-64 my-10 rounded-xl">
+            <div className="grid lg:grid-cols-12 grid-cols-1 gap-4 p-5 md:p-10">
+              <div className="col-span-7 flex flex-col justify-center py-5 max-w-xl">
+                {" "}
+                <h1 className="my-1 text-gray-200 text-2xl md:text-5xl font-bold text-start">
+                Start Trading in Minutes
+               </h1>
+                <p className="text-sm  text-gray-600- dark:text-gray-200 group-hover:font-semibold lg:text-lg text-foreground/80 my-7">
+Join thousands of traders who love our lightning-fast sign-up process. No delays  no hassle just quick access to the markets. 
+                </p>
+                <div className="mt-7 flex  items-center gap-6 w-full">
+                  <a
+                    target="_blank"
+                    href={config.login_url}
+                    className="hover:bg-[#2955FF] w-full shadow-[#191d2e] shadow-xl relative border-[#2955FF] text-center py-3 rounded-xl bg-[#0070f3] font-bold text-white transition duration-200 lg:text-xl md:ease-linear md:w-60"
+                  >
+                    Get Started{" "}
+                  </a>
+                </div>
+              </div>
+              <div className="col-span-5 flex justify-items-center ">
+                <div className="h-full img-fluid object-cover object- w-full">
+                  <Image
+                    width={300}
+                    height={300}
+                    src={Started}
+                    className="w-full object-cover rounded"
+                    alt="Image of a phone with trading signals"
+                  />
+                </div>
+              </div>
+            </div>
+          </section>
+        </Container>
+      </Wrapper>
+    </>
+  );
+};
+
+export default crypto;
